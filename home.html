@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexon Gallery</title>
+
+  <!-- Font Awesome (for icons) -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font (optional but recommended) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <div class="logo">
+      <i class="fa-solid fa-image"></i>
+      <span>Nexon Gallery</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="gallery.html">Gallery</a>
+
+    </nav>
+
+  </header>
+
+
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>Nexon Gallery</h1>
+
+      <p>Explore Visual Stories from around the world</p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-buttons">
+        <a href="gallery.html" class="btn primary">Explore Gallery</a>
+        <a href="#categories" class="btn secondary">Browse Categories</a>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= FEATURED CATEGORIES ================= -->
+  <section class="categories" id="categories">
+
+    <h2>Featured Categories</h2>
+
+    <div class="category-grid">
+
+      <div class="category-card" onclick="openCategory('nature')">
+        <img src="https://picsum.photos/800?random=1" alt="">
+        <h3>Nature</h3>
+      </div>
+
+      <div class="category-card" onclick="openCategory('tech')">
+        <img src="https://picsum.photos/800?random=2" alt="">
+        <h3>Technology</h3>
+      </div>
+
+      <div class="category-card" onclick="openCategory('art')">
+        <img src="https://picsum.photos/800?random=3" alt="">
+        <h3>Art</h3>
+      </div>
+
+      <div class="category-card" onclick="openCategory('travel')">
+        <img src="https://picsum.photos/800?random=4" alt="">
+        <h3>Travel</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= PREVIEW GALLERY ================= -->
+  <section class="preview-gallery">
+
+    <h2>Latest Highlights</h2>
+
+    <div class="image-grid">
+
+      <div class="image-card"><img src="https://picsum.photos/800?random=5" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=6" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=7" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=8" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=9" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=11" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=12" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=13" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=14" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=15" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=16" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=17" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=18" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=19" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=20" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=21" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=22" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=23" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=24" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=25" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=26" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=27" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=28" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=29" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=30" alt=""></div>
+      <div class="image-card"><img src="https://picsum.photos/800?random=31" alt=""></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>&copy; 2026 Nexon Gallery. All rights reserved.</p>
+  </footer>
+  <script src="js/main.js"></script>
+  <div id="lightbox" class="lightbox hidden">
+
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" />
+
+  </div>
+</body>
+</html>
